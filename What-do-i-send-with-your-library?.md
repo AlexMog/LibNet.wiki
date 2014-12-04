@@ -12,13 +12,9 @@ Your packet looks like this now:
 
 The 8 first bits are used for the size:
 
-|||||||||I| |A|M| |A| |P|A|C|K|E|T|
+|0|0|0|0|1|1|1|0|I| |A|M| |A| |P|A|C|K|E|T|
 
--       -
-
-|       |
-
-This part is used for the size.
+The numeric part is the size of our packet there.
 
 When a packet is readed by the library, the datas readed are only the next datas to the first 8bits.
 
