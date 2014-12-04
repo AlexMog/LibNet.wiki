@@ -14,12 +14,16 @@ The 8 first bits are used for the size:
 
 |||||||||I| |A|M| |A| |P|A|C|K|E|T|
 
-_________
+-       -
 
-Used for the size.
+|       |
+
+This part is used for the size.
 
 When a packet is readed by the library, the datas readed are only the next datas to the first 8bits.
 
 So you don't have to modify your packet to access datas :).
+
+If you want to use your own methods, and you want to access your datas, let's take the example that the packet is on the address 0x00000000, you will need to access the address 0x00000008 to get the datas!
 
 **WARNING: I'm talking about the Packet who is send, not the class Packet who is not the same thing!** This class is used to set datas in a packet.
